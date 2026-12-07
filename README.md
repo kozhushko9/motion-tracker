@@ -166,10 +166,17 @@ Benchmark tool - TensorFlow Lite `benchmark_model`:
 
 ## Setup
 
+Update the system & install git
+
+```bash
+sudo apt update
+sudo apt install git -y
+```
+
 Clone this repository 
 
 ```bash
-git clone git@github.com:kozhushko9/motion-tracker.git
+git clone https://github.com/kozhushko9/motion-tracker.git
 ```
 
 Place model files in  `./models`
